@@ -1,0 +1,1 @@
+This page globally explains the features and concepts of the system.
